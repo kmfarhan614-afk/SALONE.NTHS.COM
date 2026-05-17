@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - New Trimmer Hair Salon & Beauty Center</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 2px solid #d4af37;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d4af37;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.85) 0%, rgba(45, 45, 45, 0.85) 100%), url('usman.png') center/cover no-repeat;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: #d4af37;
+            margin-bottom: 1rem;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: #b0b0b0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .blog-layout {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 3rem;
+        }
+
+        .blog-posts {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .blog-card {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .blog-header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            padding: 2rem;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        .blog-date {
+            color: #d4af37;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-title {
+            color: #d4af37;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-category {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.1);
+            color: #d4af37;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-excerpt {
+            color: #b0b0b0;
+            margin-bottom: 1rem;
+        }
+
+        .blog-content {
+            padding: 2rem;
+        }
+
+        .blog-content p {
+            color: #b0b0b0;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .read-more:hover {
+            color: #f0d968;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: 2rem;
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .sidebar-widget {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            padding: 1.5rem;
+        }
+
+        .widget-title {
+            color: #d4af37;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 0.7rem;
+            background: #1a1a1a;
+            border: 1px solid #d4af37;
+            border-radius: 5px;
+            color: #e0e0e0;
+        }
+
+        .search-box button {
+            padding: 0.7rem 1rem;
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .search-box button:hover {
+            transform: translateY(-2px);
+        }
+
+        .categories-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .category-link {
+            color: #b0b0b0;
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            transition: color 0.3s ease;
+        }
+
+        .category-link:hover {
+            color: #d4af37;
+        }
+
+        .recent-posts {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .recent-post {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .recent-post:last-child {
+            border-bottom: none;
+        }
+
+        .recent-post-title {
+            color: #d4af37;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .recent-post-title:hover {
+            color: #f0d968;
+        }
+
+        .recent-post-date {
+            color: #b0b0b0;
+            font-size: 0.8rem;
+            margin-top: 0.3rem;
+        }
+
+        .newsletter {
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .newsletter h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .newsletter p {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter input {
+            width: 100%;
+            padding: 0.7rem;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid #000;
+            border-radius: 5px;
+            color: #000;
+            margin-bottom: 0.8rem;
+        }
+
+        .newsletter input::placeholder {
+            color: rgba(0, 0, 0, 0.6);
+        }
+
+        .newsletter button {
+            width: 100%;
+            padding: 0.7rem;
+            background: #000;
+            color: #d4af37;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter button:hover {
+            background: #1a1a1a;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+
+        .pagination a,
+        .pagination span {
+            padding: 0.7rem 1rem;
+            border: 1px solid #d4af37;
+            border-radius: 5px;
+            color: #d4af37;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .pagination a:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+        }
+
+        .pagination .active {
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            border-top: 2px solid #d4af37;
+            padding: 2rem;
+            text-align: center;
+            color: #b0b0b0;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #f0d968;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .blog-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                order: -1;
+            }
+
+            .blog-title {
+                font-size: 1.4rem;
+            }
+
+            .blog-meta {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+        <nav>
+            <a href="index.html" class="logo">New Trimmer</a>
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Salone Blog</h1>
+        <p>Tips, trends, and insights from the world of luxury</p>
+    </section>
+
+    <div class="container">
+        <div class="blog-layout">
+            <div class="blog-posts">
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <div class="blog-date">📅 May 15, 2026</div>
+                        <h2 class="blog-title">The Art of Luxury Living</h2>
+                        <span class="blog-category">Lifestyle</span>
+                        <p class="blog-excerpt">Discover what truly defines luxury and how to incorporate elegance into your everyday life.</p>
+                    </div>
+                    <div class="blog-content">
+                        <p>Luxury is not just about expensive things; it's about the experience, the attention to detail, and the feeling of being truly valued. At Salone, we believe that luxury is a lifestyle choice that reflects your personality and aspirations.</p>
+                        <p>Whether it's the finest materials, impeccable service, or a carefully curated ambiance, every element plays a crucial role in creating an unforgettable experience. Our commitment to excellence ensures that every moment spent at Salone is a testament to the art of living well.</p>
+                        <a href="#" class="read-more">Read Full Article →</a>
+                        <div class="blog-meta">
+                            <span>👤 By Sarah Johnson</span>
+                            <span>⏱️ 5 min read</span>
+                            <span>💬 12 comments</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <div class="blog-date">📅 May 12, 2026</div>
+                        <h2 class="blog-title">Wellness Trends for 2026</h2>
+                        <span class="blog-category">Wellness</span>
+                        <p class="blog-excerpt">Explore the latest wellness trends and how they can enhance your overall well-being and lifestyle.</p>
+                    </div>
+                    <div class="blog-content">
+                        <p>The wellness industry continues to evolve, with new trends emerging that focus on holistic health and personal well-being. From mindfulness practices to premium self-care experiences, the emphasis is on creating moments of peace and rejuvenation.</p>
+                        <p>At Salone, we've integrated these wellness trends into our premium packages, ensuring that your experience goes beyond relaxation and becomes a transformative journey toward better health and happiness.</p>
+                        <a href="#" class="read-more">Read Full Article →</a>
+                        <div class="blog-meta">
+                            <span>👤 By Michael Chen</span>
+                            <span>⏱️ 7 min read</span>
+                            <span>💬 8 comments</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <div class="blog-date">📅 May 10, 2026</div>
+                        <h2 class="blog-title">Creating the Perfect Ambiance</h2>
+                        <span class="blog-category">Design</span>
+                        <p class="blog-excerpt">Learn how lighting, color, and design elements come together to create an unforgettable atmosphere.</p>
+                    </div>
+                    <div class="blog-content">
+                        <p>The ambiance of a space is crucial in shaping the overall experience. Our black and gold aesthetic at Salone is carefully designed to evoke feelings of sophistication, elegance, and luxury. Every color choice, every light fixture, and every design element serves a purpose.</p>
+                        <p>The interplay between black and gold creates a timeless elegance that appeals to those who appreciate the finer things in life. It's not just about aesthetics; it's about creating an environment where guests feel valued and pampered.</p>
+                        <a href="#" class="read-more">Read Full Article →</a>
+                        <div class="blog-meta">
+                            <span>👤 By Emma Rodriguez</span>
+                            <span>⏱️ 6 min read</span>
+                            <span>💬 15 comments</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <div class="blog-date">📅 May 8, 2026</div>
+                        <h2 class="blog-title">The Importance of Professional Service</h2>
+                        <span class="blog-category">Service</span>
+                        <p class="blog-excerpt">Understanding what sets premium service apart and why it matters in the luxury industry.</p>
+                    </div>
+                    <div class="blog-content">
+                        <p>Professional service is the backbone of any luxury establishment. It's not just about being polite; it's about anticipating needs, understanding preferences, and delivering excellence consistently. Our team at Salone is trained to provide service that exceeds expectations.</p>
+                        <p>Every interaction, from the moment you book to the moment you leave, is an opportunity to demonstrate our commitment to your satisfaction. This is what separates good service from exceptional service.</p>
+                        <a href="#" class="read-more">Read Full Article →</a>
+                        <div class="blog-meta">
+                            <span>👤 By David Thompson</span>
+                            <span>⏱️ 4 min read</span>
+                            <span>💬 10 comments</span>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="pagination">
+                    <span class="active">1</span>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">Next →</a>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">Search</h3>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search articles...">
+                        <button>🔍</button>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">Categories</h3>
+                    <div class="categories-list">
+                        <a href="#" class="category-link">Lifestyle (12)</a>
+                        <a href="#" class="category-link">Wellness (8)</a>
+                        <a href="#" class="category-link">Design (6)</a>
+                        <a href="#" class="category-link">Service (5)</a>
+                        <a href="#" class="category-link">Events (4)</a>
+                        <a href="#" class="category-link">Tips & Tricks (9)</a>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">Recent Posts</h3>
+                    <div class="recent-posts">
+                        <div class="recent-post">
+                            <a href="#" class="recent-post-title">The Art of Luxury Living</a>
+                            <div class="recent-post-date">May 15, 2026</div>
+                        </div>
+                        <div class="recent-post">
+                            <a href="#" class="recent-post-title">Wellness Trends for 2026</a>
+                            <div class="recent-post-date">May 12, 2026</div>
+                        </div>
+                        <div class="recent-post">
+                            <a href="#" class="recent-post-title">Creating the Perfect Ambiance</a>
+                            <div class="recent-post-date">May 10, 2026</div>
+                        </div>
+                        <div class="recent-post">
+                            <a href="#" class="recent-post-title">Professional Service Excellence</a>
+                            <div class="recent-post-date">May 8, 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest updates and exclusive offers</p>
+                    <input type="email" placeholder="Your email">
+                    <button>Subscribe</button>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Salone. All rights reserved.</p>
+        <p>Email: info@salone.nths.com | Phone: 03119088229</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="New Trimmer Hair Salon & Beauty Center - Premium hair cutting, styling, and beauty services with stylish black and gold aesthetic. Book your appointment today.">
+    <meta name="keywords" content="hair salon, beauty center, haircut, styling, makeup, beauty services, new trimmer">
+    <meta name="author" content="New Trimmer Hair Salon & Beauty Center">
+    <title>New Trimmer Hair Salon & Beauty Center - Premium Booking</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 2px solid #d4af37;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d4af37;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.85) 0%, rgba(45, 45, 45, 0.85) 100%), url('usman.png') center/cover no-repeat;
+            padding: 6rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: #d4af37;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 1px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #b0b0b0;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* About Section */
+        .about {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: #d4af37;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: #d4af37;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            color: #b0b0b0;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            height: 300px;
+            border-radius: 10px;
+            border: 2px solid #d4af37;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #d4af37;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Features Section */
+        .features {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            padding: 4rem 2rem;
+            margin: 4rem 0;
+        }
+
+        .features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid #d4af37;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h4 {
+            color: #d4af37;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .feature-card p {
+            color: #b0b0b0;
+        }
+
+        /* Team Section */
+        .team-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .team-card {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 250px;
+            background: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #d4af37;
+            border-bottom: 2px solid #d4af37;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-info {
+            padding: 1.5rem;
+        }
+
+        .team-name {
+            color: #d4af37;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-title {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        /* Video Section */
+        .video-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .video-container {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            padding: 2rem;
+        }
+
+        .video-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .video-header h2 {
+            color: #d4af37;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .video-header p {
+            color: #b0b0b0;
+            font-size: 1.1rem;
+        }
+
+        .video-player {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .video-player video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Social Media Section */
+        .social-media-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .social-media-container {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            padding: 2rem;
+        }
+
+        .social-media-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .social-media-header h2 {
+            color: #d4af37;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .social-media-header p {
+            color: #b0b0b0;
+            font-size: 1.1rem;
+        }
+
+        .tiktok-embed-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 2rem 0;
+        }
+
+        .tiktok-embed-container iframe {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Booking Section */
+        .booking {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .booking-form {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            padding: 3rem;
+            border-radius: 10px;
+            border: 2px solid #d4af37;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #d4af37;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            background: #1a1a1a;
+            border: 1px solid #d4af37;
+            border-radius: 5px;
+            color: #e0e0e0;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #f0d968;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #d4af37 0%, #f0d968 100%);
+            color: #000;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 4rem 0;
+            border-radius: 10px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-section button {
+            background: #000;
+            color: #d4af37;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .cta-section button:hover {
+            background: #1a1a1a;
+            transform: translateY(-2px);
+        }
+
+        /* Team Section */
+        .team-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .container-team {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .team-intro {
+            text-align: center;
+            color: #b0b0b0;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+
+        .team-grid-home {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .team-card-home {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .team-card-home:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+        }
+
+        .team-photo-home {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #d4af37;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .team-photo-home img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-info-home {
+            padding: 1.5rem;
+        }
+
+        .team-name-home {
+            color: #d4af37;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+
+        .team-title-home {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            border-top: 2px solid #d4af37;
+            padding: 2rem;
+            text-align: center;
+            color: #b0b0b0;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #f0d968;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid-home {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 1rem;
+            }
+
+            .team-photo-home {
+                height: 150px;
+                font-size: 3rem;
+            }
+
+            .team-name-home {
+                font-size: 1rem;
+            }
+
+            .team-title-home {
+                font-size: 0.8rem;
+            }
+
+            .cta-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+        <nav>
+            <a href="index.html" class="logo">New Trimmer</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to New Trimmer</h1>
+            <p>Premium hair salon and beauty center. Book your appointment today.</p>
+            <a href="#booking" class="cta-button">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">About New Trimmer</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Premium Hair & Beauty Services</h3>
+                <p>New Trimmer Hair Salon & Beauty Center is your premier destination for professional hair cutting, styling, and beauty services. We combine expertise with elegant design to create an unforgettable experience.</p>
+                <p>Our commitment to excellence ensures that every appointment is handled with the utmost care and attention to detail. We pride ourselves on delivering premium quality services in everything we do.</p>
+                <p>Whether you're looking for a fresh haircut, professional styling, or beauty treatments, New Trimmer is here to exceed your expectations.</p>
+            </div>
+            <div class="about-image">
+                <img src="usman.png" alt="New Trimmer About" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2 class="section-title">Why Choose New Trimmer</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✂️</div>
+                    <h4>Expert Stylists</h4>
+                    <p>Our highly trained professionals are dedicated to providing exceptional hair and beauty services.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💅</div>
+                    <h4>Beauty Services</h4>
+                    <p>Complete beauty treatments including makeup, facials, and professional beauty care.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h4>Easy Booking</h4>
+                    <p>Simple and convenient booking process to reserve your appointment in just a few clicks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h4>Stylish Ambiance</h4>
+                    <p>Immerse yourself in our elegantly designed salon with black and gold aesthetics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🕐</div>
+                    <h4>Flexible Scheduling</h4>
+                    <p>Choose from multiple time slots that work best for your schedule.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h4>24/7 Support</h4>
+                    <p>Our customer support team is always available to assist you with any inquiries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Ready for a Premium Experience?</h2>
+        <p>Join thousands of satisfied clients who have experienced the excellence of New Trimmer</p>
+        <a href="#booking" style="text-decoration: none;"><button>Book Now</button></a>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="videos">
+        <div class="video-container">
+            <div class="video-header">
+                <h2>Our Salon in Action</h2>
+                <p>Watch our professional team delivering exceptional beauty services</p>
+            </div>
+            <div class="video-player">
+                <video controls width="100%" height="auto">
+                    <source src="RESULT.VIDEOS.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-media-section" id="social">
+        <div class="social-media-container">
+            <div class="social-media-header">
+                <h2>Follow Us on TikTok</h2>
+                <p>Watch our latest salon videos and beauty tips</p>
+            </div>
+            <div class="tiktok-embed-container">
+                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@new.trimmer.hair/video/7636058117180050695" data-video-id="7636058117180050695" style="max-width: 605px;min-width: 325px;">
+                    <section>
+                        <a target="_blank" title="@new.trimmer.hair" href="https://www.tiktok.com/@new.trimmer.hair?refer=embed">@new.trimmer.hair</a>
+                        Groom makeup
+                        <a title="newtrimmerhairsaloon" target="_blank" href="https://www.tiktok.com/tag/newtrimmerhairsaloon?refer=embed">#NewTrimmerHairSaloon</a>
+                        <a title="groommakeup" target="_blank" href="https://www.tiktok.com/tag/groommakeup?refer=embed">#groommakeup</a>
+                        <a target="_blank" title="♬ original sound - New Trimmer hair salons" href="https://www.tiktok.com/music/original-sound-7636058169404214024?refer=embed">♬ original sound - New Trimmer hair salons</a>
+                    </section>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section" id="team">
+        <div class="container-team">
+            <h2 class="section-title">Meet Our Expert Team</h2>
+            <p class="team-intro">Our talented stylists and beauty professionals are dedicated to providing you with exceptional service.</p>
+            <div class="team-grid-home">
+                <div class="team-card-home">
+                    <div class="team-photo-home" id="photo1">👤</div>
+                    <div class="team-info-home">
+                        <div class="team-name-home" id="name1">Staff Member 1</div>
+                        <div class="team-title-home" id="title1">Position</div>
+                    </div>
+                </div>
+                <div class="team-card-home">
+                    <div class="team-photo-home" id="photo2">👤</div>
+                    <div class="team-info-home">
+                        <div class="team-name-home" id="name2">Staff Member 2</div>
+                        <div class="team-title-home" id="title2">Position</div>
+                    </div>
+                </div>
+                <div class="team-card-home">
+                    <div class="team-photo-home" id="photo3">👤</div>
+                    <div class="team-info-home">
+                        <div class="team-name-home" id="name3">Staff Member 3</div>
+                        <div class="team-title-home" id="title3">Position</div>
+                    </div>
+                </div>
+                <div class="team-card-home">
+                    <div class="team-photo-home" id="photo4">👤</div>
+                    <div class="team-info-home">
+                        <div class="team-name-home" id="name4">Staff Member 4</div>
+                        <div class="team-title-home" id="title4">Position</div>
+                    </div>
+                </div>
+                <div class="team-card-home">
+                    <div class="team-photo-home" id="photo5">👤</div>
+                    <div class="team-info-home">
+                        <div class="team-name-home" id="name5">Staff Member 5</div>
+                        <div class="team-title-home" id="title5">Position</div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="staff.html" class="cta-button">View Full Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Expert Team Section -->
+    <section class="team-section">
+        <h2 class="section-title">Meet Our Expert Team</h2>
+        <div class="team-grid">
+            <!-- Staff Member 1 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo1">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name1">Master M Usman</div>
+                    <div class="team-title" id="title1">Team Lead</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 2 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo2">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name2">Fazal Subhan</div>
+                    <div class="team-title" id="title2">Senior Stylist</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 3 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo3">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name3">Fakhar Sultan</div>
+                    <div class="team-title" id="title3">Hair Specialist</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 4 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo4">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name4">Hamza Amin</div>
+                    <div class="team-title" id="title4">Beauty Expert</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 5 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo5">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name5">M Farhan</div>
+                    <div class="team-title" id="title5">Account Management</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <h2 class="section-title">Book Your Appointment</h2>
+        <form class="booking-form" onsubmit="handleBooking(event)">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Type</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="haircut">Haircut & Styling</option>
+                        <option value="beauty">Beauty & Makeup</option>
+                        <option value="nails">Nail Services</option>
+                        <option value="package">Complete Package</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Special Requests</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about any special requests or preferences..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Confirm Appointment</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 New Trimmer Hair Salon & Beauty Center. All rights reserved.</p>
+        <p>Email: usman83@gmail.com | Phone: 03119088229</p>
+        <p>Address: Charsadda Road, Dein Bahar Colony, Haji Abad, Peshawar, Pakistan</p>
+        <p>Business Hours: Daily: 9:00 AM - 11:00 PM</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="sitemap.html">Sitemap</a>
+            <a href="terms.html">Terms</a>
+        </div>
+    </footer>
+
+    <script>
+        // Function to load team member photos
+        function loadTeamPhotos() {
+            const teamMembers = [
+                { id: 1, photo: "staf 1.jpeg" },
+                { id: 2, photo: "staf 2.jpeg" },
+                { id: 3, photo: "staf 3.jpeg" },
+                { id: 4, photo: "staf4.jpeg" },
+                { id: 5, photo: "staf 5.jpeg" }
+            ];
+
+            teamMembers.forEach(member => {
+                const photoDiv = document.getElementById(`photo${member.id}`);
+                if (photoDiv) {
+                    photoDiv.innerHTML = `<img src="${member.photo}" alt="Team Member ${member.id}">`;
+                }
+            });
+        }
+
+        // Load team photos when page loads
+        document.addEventListener('DOMContentLoaded', loadTeamPhotos);
+
+        // Load TikTok embed script
+        if (window.tiktok) {
+            window.tiktok.embed.lib.render(document.body);
+        } else {
+            const script = document.createElement('script');
+            script.src = 'https://www.tiktok.com/embed.js';
+            script.async = true;
+            document.body.appendChild(script);
+        }
+
+        function handleBooking(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const date = document.getElementById('date').value;
+            const service = document.getElementById('service').value;
+
+            alert(`Thank you, ${name}! Your booking request has been received.\n\nWe will confirm your ${service} package for ${date} at ${email}.\n\nOur team will contact you shortly.`);
+
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

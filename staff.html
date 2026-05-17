@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - New Trimmer Hair Salon & Beauty Center</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 2px solid #d4af37;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d4af37;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.85) 0%, rgba(45, 45, 45, 0.85) 100%), url('usman.png') center/cover no-repeat;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: #d4af37;
+            margin-bottom: 1rem;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: #b0b0b0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: #d4af37;
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .team-card {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 300px;
+            background: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: #d4af37;
+            border-bottom: 2px solid #d4af37;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-info {
+            padding: 2rem;
+        }
+
+        .team-name {
+            color: #d4af37;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-title {
+            color: #b0b0b0;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .team-description {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .intro-section {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            padding: 3rem;
+            margin-bottom: 4rem;
+            text-align: center;
+        }
+
+        .intro-section h2 {
+            color: #d4af37;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section p {
+            color: #b0b0b0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            border-top: 2px solid #d4af37;
+            padding: 2rem;
+            text-align: center;
+            color: #b0b0b0;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #f0d968;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .intro-section {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+        <nav>
+            <a href="index.html" class="logo">New Trimmer</a>
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="staff.html">Our Team</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#booking">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Our Professional Team</h1>
+        <p>Meet the talented stylists and beauty experts at New Trimmer</p>
+    </section>
+
+    <div class="container">
+        <div class="intro-section">
+            <h2>Expert Professionals Dedicated to Your Beauty</h2>
+            <p>Our team consists of highly trained and experienced professionals who are passionate about delivering exceptional hair and beauty services. Each member brings unique expertise and creativity to ensure you receive the best care possible.</p>
+        </div>
+
+        <h2 class="section-title">Meet Our Team</h2>
+
+        <div class="team-grid">
+            <!-- Staff Member 1 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo1">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name1">Master M Usman</div>
+                    <div class="team-title" id="title1">Team Lead</div>
+                    <div class="team-description">Professional with years of experience in hair and beauty services.</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 2 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo2">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name2">Fazal Subhan</div>
+                    <div class="team-title" id="title2">Senior Stylist</div>
+                    <div class="team-description">Professional with years of experience in hair and beauty services.</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 3 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo3">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name3">Fakhar Sultan</div>
+                    <div class="team-title" id="title3">Hair Specialist</div>
+                    <div class="team-description">Professional with years of experience in hair and beauty services.</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 4 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo4">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name4">Hamza Amin</div>
+                    <div class="team-title" id="title4">Beauty Expert</div>
+                    <div class="team-description">Professional with years of experience in hair and beauty services.</div>
+                </div>
+            </div>
+
+            <!-- Staff Member 5 -->
+            <div class="team-card">
+                <div class="team-photo" id="photo5">
+                    👤
+                </div>
+                <div class="team-info">
+                    <div class="team-name" id="name5">M Farhan</div>
+                    <div class="team-title" id="title5">Account Management</div>
+                    <div class="team-description">Professional with years of experience in hair and beauty services.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 New Trimmer Hair Salon & Beauty Center. All rights reserved.</p>
+        <p>Email: usman83@gmail.com | Phone: 03119088229</p>
+        <p>Address: Charsadda Road, Dein Bahar Colony, Haji Abad, Peshawar, Pakistan</p>
+        <p>Business Hours: Daily: 9:00 AM - 11:00 PM</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="sitemap.html">Sitemap</a>
+            <a href="terms.html">Terms</a>
+        </div>
+    </footer>
+
+    <script>
+        // Function to load team member photos
+        function loadTeamPhotos() {
+            const teamMembers = [
+                { id: 1, photo: "staf 1.jpeg" },
+                { id: 2, photo: "staf 2.jpeg" },
+                { id: 3, photo: "staf 3.jpeg" },
+                { id: 4, photo: "staf4.jpeg" },
+                { id: 5, photo: "staf 5.jpeg" }
+            ];
+
+            teamMembers.forEach(member => {
+                const photoDiv = document.getElementById(`photo${member.id}`);
+                if (photoDiv) {
+                    photoDiv.innerHTML = `<img src="${member.photo}" alt="Team Member ${member.id}">`;
+                }
+            });
+        }
+
+        // Load team photos when page loads
+        document.addEventListener('DOMContentLoaded', loadTeamPhotos);
+    </script>
+</body>
+</html>
